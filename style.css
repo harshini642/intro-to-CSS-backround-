@@ -1,0 +1,9 @@
+#a1 {
+    background-color: red ;
+    height:200px;
+}
+#a2 {
+    background-image: url("https://www.lifeinthefingerlakes.com/wp-content/uploads/2019/10/finger-lakes-sunset-690x394.jpg");
+    height:200px;
+    background-repeat: no-repeat;
+}
